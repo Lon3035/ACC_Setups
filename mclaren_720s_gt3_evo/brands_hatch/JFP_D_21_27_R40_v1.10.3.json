@@ -1,0 +1,405 @@
+{
+	"carName": "mclaren_720s_gt3_evo",
+	"basicSetup":
+	{
+		"tyres":
+		{
+			"tyreCompound": 0,
+			"tyrePressure": [ 49, 59, 45, 58 ]
+		},
+		"alignment":
+		{
+			"camber": [ 0, 0, 0, 0 ],
+			"toe": [ 23, 23, 13, 13 ],
+			"staticCamber": [ -4.6767034530639648, -4.6701970100402832, -5.3634800910949707, -5.3547825813293457 ],
+			"toeOutLinear": [ 0.0020176852121949196, 0.0020176959224045277, 3.717033177963458e-05, 3.7161273212404922e-05 ],
+			"casterLF": 46,
+			"casterRF": 46,
+			"steerRatio": 0
+		},
+		"electronics":
+		{
+			"tC1": 1,
+			"tC2": 0,
+			"abs": 2,
+			"eCUMap": 0,
+			"fuelMix": 0,
+			"telemetryLaps": 99
+		},
+		"strategy":
+		{
+			"fuel": 40,
+			"nPitStops": 0,
+			"tyreSet": 3,
+			"frontBrakePadCompound": 0,
+			"rearBrakePadCompound": 0,
+			"pitStrategy": [
+				{
+					"fuelToAdd": 33,
+					"tyres":
+					{
+						"tyreCompound": 0,
+						"tyrePressure": [ 49, 59, 45, 58 ]
+					},
+					"tyreSet": 0,
+					"frontBrakePadCompound": 0,
+					"rearBrakePadCompound": 0
+				},
+				{
+					"fuelToAdd": 33,
+					"tyres":
+					{
+						"tyreCompound": 0,
+						"tyrePressure": [ 49, 59, 45, 58 ]
+					},
+					"tyreSet": 2,
+					"frontBrakePadCompound": 0,
+					"rearBrakePadCompound": 0
+				},
+				{
+					"fuelToAdd": 33,
+					"tyres":
+					{
+						"tyreCompound": 0,
+						"tyrePressure": [ 49, 59, 45, 58 ]
+					},
+					"tyreSet": 2,
+					"frontBrakePadCompound": 0,
+					"rearBrakePadCompound": 0
+				},
+				{
+					"fuelToAdd": 33,
+					"tyres":
+					{
+						"tyreCompound": 0,
+						"tyrePressure": [ 49, 59, 45, 58 ]
+					},
+					"tyreSet": 2,
+					"frontBrakePadCompound": 0,
+					"rearBrakePadCompound": 0
+				},
+				{
+					"fuelToAdd": 33,
+					"tyres":
+					{
+						"tyreCompound": 0,
+						"tyrePressure": [ 49, 59, 45, 58 ]
+					},
+					"tyreSet": 2,
+					"frontBrakePadCompound": 0,
+					"rearBrakePadCompound": 0
+				},
+				{
+					"fuelToAdd": 33,
+					"tyres":
+					{
+						"tyreCompound": 0,
+						"tyrePressure": [ 49, 59, 45, 58 ]
+					},
+					"tyreSet": 2,
+					"frontBrakePadCompound": 0,
+					"rearBrakePadCompound": 0
+				},
+				{
+					"fuelToAdd": 33,
+					"tyres":
+					{
+						"tyreCompound": 0,
+						"tyrePressure": [ 49, 59, 45, 58 ]
+					},
+					"tyreSet": 2,
+					"frontBrakePadCompound": 0,
+					"rearBrakePadCompound": 0
+				},
+				{
+					"fuelToAdd": 33,
+					"tyres":
+					{
+						"tyreCompound": 0,
+						"tyrePressure": [ 49, 59, 45, 58 ]
+					},
+					"tyreSet": 2,
+					"frontBrakePadCompound": 0,
+					"rearBrakePadCompound": 0
+				},
+				{
+					"fuelToAdd": 33,
+					"tyres":
+					{
+						"tyreCompound": 0,
+						"tyrePressure": [ 49, 59, 45, 58 ]
+					},
+					"tyreSet": 2,
+					"frontBrakePadCompound": 0,
+					"rearBrakePadCompound": 0
+				},
+				{
+					"fuelToAdd": 33,
+					"tyres":
+					{
+						"tyreCompound": 0,
+						"tyrePressure": [ 49, 59, 45, 58 ]
+					},
+					"tyreSet": 2,
+					"frontBrakePadCompound": 0,
+					"rearBrakePadCompound": 0
+				},
+				{
+					"fuelToAdd": 33,
+					"tyres":
+					{
+						"tyreCompound": 0,
+						"tyrePressure": [ 49, 59, 45, 58 ]
+					},
+					"tyreSet": 2,
+					"frontBrakePadCompound": 0,
+					"rearBrakePadCompound": 0
+				},
+				{
+					"fuelToAdd": 33,
+					"tyres":
+					{
+						"tyreCompound": 0,
+						"tyrePressure": [ 49, 59, 45, 58 ]
+					},
+					"tyreSet": 2,
+					"frontBrakePadCompound": 0,
+					"rearBrakePadCompound": 0
+				},
+				{
+					"fuelToAdd": 33,
+					"tyres":
+					{
+						"tyreCompound": 0,
+						"tyrePressure": [ 49, 59, 45, 58 ]
+					},
+					"tyreSet": 2,
+					"frontBrakePadCompound": 0,
+					"rearBrakePadCompound": 0
+				},
+				{
+					"fuelToAdd": 33,
+					"tyres":
+					{
+						"tyreCompound": 0,
+						"tyrePressure": [ 49, 59, 45, 58 ]
+					},
+					"tyreSet": 2,
+					"frontBrakePadCompound": 0,
+					"rearBrakePadCompound": 0
+				},
+				{
+					"fuelToAdd": 33,
+					"tyres":
+					{
+						"tyreCompound": 0,
+						"tyrePressure": [ 49, 59, 45, 58 ]
+					},
+					"tyreSet": 2,
+					"frontBrakePadCompound": 0,
+					"rearBrakePadCompound": 0
+				},
+				{
+					"fuelToAdd": 33,
+					"tyres":
+					{
+						"tyreCompound": 0,
+						"tyrePressure": [ 49, 59, 45, 58 ]
+					},
+					"tyreSet": 2,
+					"frontBrakePadCompound": 0,
+					"rearBrakePadCompound": 0
+				},
+				{
+					"fuelToAdd": 33,
+					"tyres":
+					{
+						"tyreCompound": 0,
+						"tyrePressure": [ 49, 59, 45, 58 ]
+					},
+					"tyreSet": 2,
+					"frontBrakePadCompound": 0,
+					"rearBrakePadCompound": 0
+				},
+				{
+					"fuelToAdd": 33,
+					"tyres":
+					{
+						"tyreCompound": 0,
+						"tyrePressure": [ 49, 59, 45, 58 ]
+					},
+					"tyreSet": 2,
+					"frontBrakePadCompound": 0,
+					"rearBrakePadCompound": 0
+				},
+				{
+					"fuelToAdd": 33,
+					"tyres":
+					{
+						"tyreCompound": 0,
+						"tyrePressure": [ 49, 59, 45, 58 ]
+					},
+					"tyreSet": 2,
+					"frontBrakePadCompound": 0,
+					"rearBrakePadCompound": 0
+				},
+				{
+					"fuelToAdd": 33,
+					"tyres":
+					{
+						"tyreCompound": 0,
+						"tyrePressure": [ 49, 59, 45, 58 ]
+					},
+					"tyreSet": 2,
+					"frontBrakePadCompound": 0,
+					"rearBrakePadCompound": 0
+				},
+				{
+					"fuelToAdd": 33,
+					"tyres":
+					{
+						"tyreCompound": 0,
+						"tyrePressure": [ 49, 59, 45, 58 ]
+					},
+					"tyreSet": 2,
+					"frontBrakePadCompound": 0,
+					"rearBrakePadCompound": 0
+				},
+				{
+					"fuelToAdd": 33,
+					"tyres":
+					{
+						"tyreCompound": 0,
+						"tyrePressure": [ 49, 59, 45, 58 ]
+					},
+					"tyreSet": 2,
+					"frontBrakePadCompound": 0,
+					"rearBrakePadCompound": 0
+				},
+				{
+					"fuelToAdd": 33,
+					"tyres":
+					{
+						"tyreCompound": 0,
+						"tyrePressure": [ 49, 59, 45, 58 ]
+					},
+					"tyreSet": 2,
+					"frontBrakePadCompound": 0,
+					"rearBrakePadCompound": 0
+				},
+				{
+					"fuelToAdd": 33,
+					"tyres":
+					{
+						"tyreCompound": 0,
+						"tyrePressure": [ 49, 59, 45, 58 ]
+					},
+					"tyreSet": 2,
+					"frontBrakePadCompound": 0,
+					"rearBrakePadCompound": 0
+				},
+				{
+					"fuelToAdd": 33,
+					"tyres":
+					{
+						"tyreCompound": 0,
+						"tyrePressure": [ 49, 59, 45, 58 ]
+					},
+					"tyreSet": 2,
+					"frontBrakePadCompound": 0,
+					"rearBrakePadCompound": 0
+				},
+				{
+					"fuelToAdd": 33,
+					"tyres":
+					{
+						"tyreCompound": 0,
+						"tyrePressure": [ 49, 59, 45, 58 ]
+					},
+					"tyreSet": 2,
+					"frontBrakePadCompound": 0,
+					"rearBrakePadCompound": 0
+				},
+				{
+					"fuelToAdd": 33,
+					"tyres":
+					{
+						"tyreCompound": 0,
+						"tyrePressure": [ 49, 59, 45, 58 ]
+					},
+					"tyreSet": 2,
+					"frontBrakePadCompound": 0,
+					"rearBrakePadCompound": 0
+				},
+				{
+					"fuelToAdd": 33,
+					"tyres":
+					{
+						"tyreCompound": 0,
+						"tyrePressure": [ 49, 59, 45, 58 ]
+					},
+					"tyreSet": 2,
+					"frontBrakePadCompound": 0,
+					"rearBrakePadCompound": 0
+				},
+				{
+					"fuelToAdd": 33,
+					"tyres":
+					{
+						"tyreCompound": 0,
+						"tyrePressure": [ 49, 59, 45, 58 ]
+					},
+					"tyreSet": 2,
+					"frontBrakePadCompound": 0,
+					"rearBrakePadCompound": 0
+				},
+				{
+					"fuelToAdd": 33,
+					"tyres":
+					{
+						"tyreCompound": 0,
+						"tyrePressure": [ 49, 59, 45, 58 ]
+					},
+					"tyreSet": 2,
+					"frontBrakePadCompound": 0,
+					"rearBrakePadCompound": 0
+				}
+			],
+			"fuelPerLap": 2.6500000953674316
+		}
+	},
+	"advancedSetup":
+	{
+		"mechanicalBalance":
+		{
+			"aRBFront": 11,
+			"aRBRear": 4,
+			"wheelRate": [ 0, 0, 0, 0 ],
+			"bumpStopRateUp": [ 0, 0, 0, 0 ],
+			"bumpStopRateDn": [ 0, 0, 10, 10 ],
+			"bumpStopWindow": [ 40, 40, 20, 20 ],
+			"brakeTorque": 20,
+			"brakeBias": 10
+		},
+		"dampers":
+		{
+			"bumpSlow": [ 0, 0, 0, 0 ],
+			"bumpFast": [ 0, 0, 0, 0 ],
+			"reboundSlow": [ 40, 40, 40, 40 ],
+			"reboundFast": [ 39, 39, 39, 39 ]
+		},
+		"aeroBalance":
+		{
+			"rideHeight": [ 0, 6, 16, 18 ],
+			"rodLength": [ 55.885005950927734, 55.885005950927734, 56.080963134765625, 56.080963134765625 ],
+			"splitter": 0,
+			"rearWing": 11,
+			"brakeDuct": [ 3, 3 ]
+		},
+		"drivetrain":
+		{
+			"preload": 6
+		}
+	},
+	"trackBopType": 36
+}
